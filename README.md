@@ -210,11 +210,11 @@ _Independent groups not tied to a specific language or project._
 
 _Wondering how more experienced users have set up their thermostat schedules, presence detection, or automations? These are full Home Assistant configurations published on GitHub. Read them like recipe books, copy the bits that look useful, and skip the rest._
 
-- [Carlo Costanzo](https://github.com/CCOSTAN/Home-AssistantConfig#logo) - Probably the most documented configuration out there (5,334★).
+- [Carlo Costanzo](https://github.com/CCOSTAN/Home-AssistantConfig#logo) - Probably the most documented configuration out there (5,339★).
 - [DubhAd](https://github.com/DubhAd/Home-AssistantConfig) - Also known as Tinkerer, shares his configuration files (691★).
 - [geekofweek](https://github.com/geekofweek/homeassistant) - Has 300+ automations (1,493★).
 - [Alok Saboo](https://github.com/arsaboo/homeassistant-config) - Also known as arsaboo. Regularly updated (1,965★).
-- [Franck Nijhof](https://github.com/frenck/home-assistant-config) - Home Assistant OS based, very different configuration structure compared to others (2,046★).
+- [Franck Nijhof](https://github.com/frenck/home-assistant-config) - Home Assistant OS based, very different configuration structure compared to others (2,045★).
 - [Klaas Schoute](https://github.com/klaasnicolaas/Student-homeassistant-config) - Home Assistant OS based, Intel NUC, Ubuntu Server, Docker and regularly updated (222★).
 - [Ryan Warner](https://github.com/rwarner/Home-Assistant-Config) - Docker on Ubuntu HA Config, maintained since early HA. Highly documented and regularly updated (8★).
 
@@ -226,161 +226,161 @@ _Integrations Home Assistant does not ship with out of the box, written by the c
 
 _Wire Home Assistant up to a large language model and let it read your devices, build dashboards, write automations, or describe what your cameras see._
 
-- [LLM Vision](https://github.com/valentinfrlch/ha-llmvision) - Add visual intelligence to your automations: caption camera snapshots, summarize what is happening, react to specific events (1,533★).
-- [AI Automation Suggester](https://github.com/ITSpecialist111/ai_automation_suggester) - Scan your entities and ask an AI provider (OpenAI, Anthropic, Google, Groq, Ollama) for tailored automation suggestions, surfaced as notifications (811★).
+- [LLM Vision](https://github.com/valentinfrlch/ha-llmvision) - Add visual intelligence to your automations: caption camera snapshots, summarize what is happening, react to specific events (1,539★).
+- [AI Automation Suggester](https://github.com/ITSpecialist111/ai_automation_suggester) - Scan your entities and ask an AI provider (OpenAI, Anthropic, Google, Groq, Ollama) for tailored automation suggestions, surfaced as notifications (813★).
 
 ### 💡 Lighting
 
 _Effects, schedules, and behaviour layers that sit on top of your lights._
 
 - [Circadian Lighting](https://github.com/claytonjn/hass-circadian_lighting) - Slowly synchronizes your color-changing lights with the naturally occurring color temperature of the sky throughout the day (908★).
-- [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) - Slowly adjust the brightness and color temperature of your lights based on the position of the sun (3,599★).
-- [Govee](https://github.com/LaggAt/hacs-govee) - Local control of Govee Wi-Fi lights and bulbs, including effects and color modes (367★).
+- [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) - Slowly adjust the brightness and color temperature of your lights based on the position of the sun (3,611★).
+- [Govee](https://github.com/LaggAt/hacs-govee) - Local control of Govee Wi-Fi lights and bulbs, including effects and color modes (369★).
 
 ### 🌡️ Climate
 
 _Smarter thermostats, comfort sensors, and HVAC integrations that go beyond what comes built in._
 
-- [Better Thermostat](https://github.com/KartoffelToby/better_thermostat) - Smarter thermostat with window detection, heating curves, and per-room comfort profiles for thermostatic radiator valves (1,570★).
-- [Versatile Thermostat](https://github.com/jmcollin78/versatile_thermostat) - Full-featured thermostat with presets, window detection, motion-based comfort, and presence (1,299★).
-- [Midea Air Appliances LAN](https://github.com/nbogojevic/homeassistant-midea-air-appliances-lan) - Local control of Midea air conditioners, dehumidifiers, and other appliances over LAN (490★).
-- [Smart Autotune Thermostat (SAT)](https://github.com/Alexwijn/SAT) - Self-tuning thermostat that talks to OpenTherm, ESPHome, or MQTT gateways and adapts the heating curve to your home over time (265★).
+- [Better Thermostat](https://github.com/KartoffelToby/better_thermostat) - Smarter thermostat with window detection, heating curves, and per-room comfort profiles for thermostatic radiator valves (1,584★).
+- [Versatile Thermostat](https://github.com/jmcollin78/versatile_thermostat) - Full-featured thermostat with presets, window detection, motion-based comfort, and presence (1,314★).
+- [Midea Air Appliances LAN](https://github.com/nbogojevic/homeassistant-midea-air-appliances-lan) - Local control of Midea air conditioners, dehumidifiers, and other appliances over LAN (491★).
+- [Smart Autotune Thermostat (SAT)](https://github.com/Alexwijn/SAT) - Self-tuning thermostat that talks to OpenTherm, ESPHome, or MQTT gateways and adapts the heating curve to your home over time (269★).
 - [Dual Smart Thermostat](https://github.com/swingerman/ha-dual-smart-thermostat) - Enhanced version of the built-in generic thermostat, with separate heating and cooling, floor temperature limits, and humidity controls (240★).
 
 ### ⚡ Energy & solar
 
 _Pull your solar inverter, smart meter, home battery, or utility tariff into Home Assistant and feed the energy dashboard._
 
-- [Powercalc](https://github.com/bramstroker/homeassistant-powercalc) - Calculate estimated power consumption of lights and other devices, even those that don't report it themselves (1,661★).
-- [Anker Solix](https://github.com/thomluther/ha-anker-solix) - Pull Anker Solix balcony solar systems, batteries, and power stations into the energy dashboard with live state, history, and charging control (1,138★).
+- [Powercalc](https://github.com/bramstroker/homeassistant-powercalc) - Calculate estimated power consumption of lights and other devices, even those that don't report it themselves (1,664★).
+- [Anker Solix](https://github.com/thomluther/ha-anker-solix) - Pull Anker Solix balcony solar systems, batteries, and power stations into the energy dashboard with live state, history, and charging control (1,139★).
 - [Octopus Energy](https://github.com/BottlecapDave/HomeAssistant-OctopusEnergy) - Pull Octopus Energy tariffs, smart meter readings, intelligent dispatch slots, and saving sessions into your dashboard (1,057★).
-- [Huawei Solar](https://github.com/wlcrs/huawei_solar) - Read and control Huawei solar inverters and home batteries over Modbus, including grid charge windows (953★).
-- [SolaX Modbus](https://github.com/wills106/homeassistant-solax-modbus) - Talk to SolaX, Solinteg, Sofar, Growatt, and other inverters over Modbus, including read-only and inverter control modes (535★).
-- [Solarman](https://github.com/davidrapan/ha-solarman) - Read Deye, Sofar, and other Solarman-branded inverters via the Solarman stick logger (561★).
-- [OCPP](https://github.com/lbbrhzn/ocpp) - Bring electric vehicle chargers that speak OCPP into the energy dashboard, with start, stop, and per-session metering (416★).
-- [Solcast PV Forecast](https://github.com/BJReplay/ha-solcast-solar) - Pulls Solcast solar production forecasts so you can see expected generation for the day, with up-to-the-hour confidence bands (482★).
+- [Huawei Solar](https://github.com/wlcrs/huawei_solar) - Read and control Huawei solar inverters and home batteries over Modbus, including grid charge windows (955★).
+- [SolaX Modbus](https://github.com/wills106/homeassistant-solax-modbus) - Talk to SolaX, Solinteg, Sofar, Growatt, and other inverters over Modbus, including read-only and inverter control modes (536★).
+- [Solarman](https://github.com/davidrapan/ha-solarman) - Read Deye, Sofar, and other Solarman-branded inverters via the Solarman stick logger (563★).
+- [OCPP](https://github.com/lbbrhzn/ocpp) - Bring electric vehicle chargers that speak OCPP into the energy dashboard, with start, stop, and per-session metering (418★).
+- [Solcast PV Forecast](https://github.com/BJReplay/ha-solcast-solar) - Pulls Solcast solar production forecasts so you can see expected generation for the day, with up-to-the-hour confidence bands (483★).
 - [EPEX Spot](https://github.com/mampfes/ha_epex_spot) - Brings hourly EPEX spot electricity prices into your dashboard so you can shift loads to the cheapest slots (326★).
-- [ENTSO-e Day-Ahead Prices](https://github.com/JaccoR/hass-entso-e) - Fetches day-ahead electricity prices from the ENTSO-e Transparency Platform across most European countries (280★).
-- [SolarEdge Modbus Multi](https://github.com/WillCodeForCats/solaredge-modbus-multi) - Reads SolarEdge inverters, meters, and batteries locally over Modbus/TCP, with multi-inverter and three-phase support (344★).
-- [FoxESS Modbus](https://github.com/nathanmarlor/foxess_modbus) - Connects directly to FoxESS solar inverters over Modbus, no cloud round-trips, for real-time status and control (349★).
+- [ENTSO-e Day-Ahead Prices](https://github.com/JaccoR/hass-entso-e) - Fetches day-ahead electricity prices from the ENTSO-e Transparency Platform across most European countries (281★).
+- [SolarEdge Modbus Multi](https://github.com/WillCodeForCats/solaredge-modbus-multi) - Reads SolarEdge inverters, meters, and batteries locally over Modbus/TCP, with multi-inverter and three-phase support (343★).
+- [FoxESS Modbus](https://github.com/nathanmarlor/foxess_modbus) - Connects directly to FoxESS solar inverters over Modbus, no cloud round-trips, for real-time status and control (353★).
 - [Victron GX](https://github.com/sfstar/hass-victron) - Reads data from a Victron GX device over Modbus/TCP, exposing inverters, batteries, solar chargers, and AC inputs (323★).
-- [Solis Sensor](https://github.com/hultenvp/solis-sensor) - Talks to the SolisCloud PV monitoring portal so you can pull Solis inverter generation, battery, and grid data into the energy dashboard (334★).
+- [Solis Sensor](https://github.com/hultenvp/solis-sensor) - Talks to the SolisCloud PV monitoring portal so you can pull Solis inverter generation, battery, and grid data into the energy dashboard (335★).
 - [GoodWe Inverter](https://github.com/mletenay/home-assistant-goodwe-inverter) - Pulls live data from GoodWe solar inverters over the local network for use in the energy dashboard (247★).
 - [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer) - Starts and stops your appliances based on solar surplus production so you self-consume rather than export (250★).
-- [Dynamic Energy Cost](https://github.com/martinarva/dynamic_energy_cost) - Tracks real-time and cumulative energy cost against a dynamic price feed like Nord Pool or EPEX (207★).
-- [Energi Data Service](https://github.com/MTrab/energidataservice) - Fetches Danish electricity spot prices from the Energi Data Service API for use in price-aware automations (286★).
+- [Dynamic Energy Cost](https://github.com/martinarva/dynamic_energy_cost) - Tracks real-time and cumulative energy cost against a dynamic price feed like Nord Pool or EPEX (208★).
+- [Energi Data Service](https://github.com/MTrab/energidataservice) - Fetches Danish electricity spot prices from the Energi Data Service API for use in price-aware automations (287★).
 
 ### 📹 Cameras & video
 
 _Pair specific camera brands and video sources that Home Assistant does not support out of the box._
 
-- [HASS Aarlo](https://github.com/twrecked/hass-aarlo) - Asynchronous Arlo integration. Similar to the Arlo web site; monitors events and states for all base stations, cameras and doorbells (486★).
-- [WebRTC Camera](https://github.com/AlexxIT/WebRTC) - View RTSP streams from IP Cameras in real-time through WebRTC or MSE with Pan/Zoom controls (2,210★).
-- [Frigate](https://github.com/blakeblackshear/frigate-hass-integration) - Integrate the Frigate NVR with local object detection into your dashboard, alerts, and snapshots (1,311★).
-- [Eufy Security](https://github.com/fuatakgun/eufy_security) - Manage Eufy Security cameras, doorbells, and base stations with live streams and event notifications (1,410★).
-- [Tapo Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) - Control TP-Link Tapo cameras with PTZ, motion events, and a live RTSP stream (2,073★).
+- [HASS Aarlo](https://github.com/twrecked/hass-aarlo) - Asynchronous Arlo integration. Similar to the Arlo web site; monitors events and states for all base stations, cameras and doorbells (488★).
+- [WebRTC Camera](https://github.com/AlexxIT/WebRTC) - View RTSP streams from IP Cameras in real-time through WebRTC or MSE with Pan/Zoom controls (2,216★).
+- [Frigate](https://github.com/blakeblackshear/frigate-hass-integration) - Integrate the Frigate NVR with local object detection into your dashboard, alerts, and snapshots (1,319★).
+- [Eufy Security](https://github.com/fuatakgun/eufy_security) - Manage Eufy Security cameras, doorbells, and base stations with live streams and event notifications (1,414★).
+- [Tapo Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) - Control TP-Link Tapo cameras with PTZ, motion events, and a live RTSP stream (2,084★).
 - [Dahua](https://github.com/rroller/dahua) - Pair Dahua cameras and doorbells with motion events, snapshots, sirens, and PTZ controls (580★).
 
 ### 🚨 Security & alarm
 
 _Turn Home Assistant into a fully-featured alarm system with arm and disarm flows, user codes, zones, and panic._
 
-- [Alarmo](https://github.com/nielsfaber/alarmo) - Easy-to-use alarm system with arm/disarm flows, user codes, zones, and panic mode (2,370★).
-- [Keymaster](https://github.com/FutureTense/keymaster) - Manages user codes on Z-Wave smart locks, including per-user schedules, one-time codes, and notifications (353★).
+- [Alarmo](https://github.com/nielsfaber/alarmo) - Easy-to-use alarm system with arm/disarm flows, user codes, zones, and panic mode (2,372★).
+- [Keymaster](https://github.com/FutureTense/keymaster) - Manages user codes on Z-Wave smart locks, including per-user schedules, one-time codes, and notifications (354★).
 
 ### 🔊 Voice & media playback
 
 _Send commands to voice speakers and media players, or relay what they hear and play back into Home Assistant._
 
 - [Spotcast](https://github.com/fondberg/spotcast) - Start Spotify playback on an idle Chromecast device as well as control Spotify connect devices (815★).
-- [Alexa Media Player](https://github.com/alandtse/alexa_media_player) - Control Amazon Alexa devices: announce, play media, and pull device state into your automations (2,009★).
-- [YandexStation](https://github.com/AlexxIT/YandexStation) - Control Yandex Station speakers and other smart-home devices through Alice (2,025★).
-- [Yandex Smart Home](https://github.com/dext0r/yandex_smart_home) - Expose your devices to Yandex Alice and the Yandex smart-home app (1,102★).
-- [View Assist Companion](https://github.com/msp1974/ViewAssist_Companion_App) - Companion Android app and integration that turns a tablet into a hands-free voice and dashboard satellite (547★).
+- [Alexa Media Player](https://github.com/alandtse/alexa_media_player) - Control Amazon Alexa devices: announce, play media, and pull device state into your automations (2,016★).
+- [YandexStation](https://github.com/AlexxIT/YandexStation) - Control Yandex Station speakers and other smart-home devices through Alice (2,033★).
+- [Yandex Smart Home](https://github.com/dext0r/yandex_smart_home) - Expose your devices to Yandex Alice and the Yandex smart-home app (1,104★).
+- [View Assist Companion](https://github.com/msp1974/ViewAssist_Companion_App) - Companion Android app and integration that turns a tablet into a hands-free voice and dashboard satellite (552★).
 
 ### 🚗 Cars & EV charging
 
 _Track your car's battery, location, and charging state, or control where and when it plugs in._
 
-- [Kia Uvo & Hyundai Bluelink](https://github.com/Hyundai-Kia-Connect/kia_uvo) - Track and control Kia Connect (Uvo) and Hyundai Bluelink cars across EU, Canada, and USA, including charging, climate, and lock state (994★).
-- [Tesla](https://github.com/alandtse/tesla) - Track Tesla cars and Powerwalls with charging, climate, location, and security state, using a refresh token from a third-party login app (791★).
-- [Volkswagen Carnet](https://github.com/robinostlund/homeassistant-volkswagencarnet) - Track charging state, climate preconditioning, and remote lock and honk for Volkswagen cars on the Carnet platform (718★).
+- [Kia Uvo & Hyundai Bluelink](https://github.com/Hyundai-Kia-Connect/kia_uvo) - Track and control Kia Connect (Uvo) and Hyundai Bluelink cars across EU, Canada, and USA, including charging, climate, and lock state (998★).
+- [Tesla](https://github.com/alandtse/tesla) - Track Tesla cars and Powerwalls with charging, climate, location, and security state, using a refresh token from a third-party login app (793★).
+- [Volkswagen Carnet](https://github.com/robinostlund/homeassistant-volkswagencarnet) - Track charging state, climate preconditioning, and remote lock and honk for Volkswagen cars on the Carnet platform (719★).
 - [Audi Connect](https://github.com/audiconnect/audi_connect_ha) - Tracks Audi cars over the Audi Connect API, including charging state, range, lock, and climate preconditioning (387★).
-- [Polestar](https://github.com/pypolestar/polestar_api) - Reads Polestar EVs through the Polestar app API, with range, charging, and location data (283★).
-- [Stellantis Vehicles](https://github.com/andreadegiovine/homeassistant-stellantis-vehicles) - Adds Stellantis cars (Peugeot, Citroen, Fiat, Opel, Vauxhall, DS) over the manufacturer API for range, lock, and climate (304★).
-- [evcc](https://github.com/marq24/ha-evcc) - Connects to an evcc instance to surface charge sessions, solar matching, and per-loadpoint state (696★).
+- [Polestar](https://github.com/pypolestar/polestar_api) - Reads Polestar EVs through the Polestar app API, with range, charging, and location data (286★).
+- [Stellantis Vehicles](https://github.com/andreadegiovine/homeassistant-stellantis-vehicles) - Adds Stellantis cars (Peugeot, Citroen, Fiat, Opel, Vauxhall, DS) over the manufacturer API for range, lock, and climate (312★).
+- [evcc](https://github.com/marq24/ha-evcc) - Connects to an evcc instance to surface charge sessions, solar matching, and per-loadpoint state (884★).
 - [Easee EV Charger](https://github.com/nordicopen/easee_hass) - Adds Easee EV chargers with live charge state, dynamic load balancing, and per-session metering (288★).
-- [EV Smart Charging](https://github.com/jonasbkarlsson/ev_smart_charging) - Plans an electric vehicle charging schedule across the cheapest hours of a dynamic tariff, working with most chargers and price sensors (333★).
+- [EV Smart Charging](https://github.com/jonasbkarlsson/ev_smart_charging) - Plans an electric vehicle charging schedule across the cheapest hours of a dynamic tariff, working with most chargers and price sensors (334★).
 
 ### 📍 Presence & location
 
 _Figure out who is home and where they are, often more accurately than the built-in device tracker._
 
-- [iCloud3](https://github.com/gcobb321/icloud3) - Improved version of the iCloud device tracker component with a lot of capabilities (954★).
-- [iPhone Detect](https://github.com/mudape/iphonedetect) - Detect iPhones (and other phones) on the local Wi-Fi without an app, by sending a UDP probe and watching for the reply (663★).
-- [Flightradar24](https://github.com/AlexandrErohin/home-assistant-flightradar24) - Track aircraft flying over a configurable bounding box around your home using Flightradar24 (581★).
-- [Places](https://github.com/custom-components/places) - Reverse-geocodes a device tracker location through OpenStreetMap so automations can react to "at the supermarket" rather than raw coordinates (221★).
+- [iCloud3](https://github.com/gcobb321/icloud3) - Improved version of the iCloud device tracker component with a lot of capabilities (963★).
+- [iPhone Detect](https://github.com/mudape/iphonedetect) - Detect iPhones (and other phones) on the local Wi-Fi without an app, by sending a UDP probe and watching for the reply (664★).
+- [Flightradar24](https://github.com/AlexandrErohin/home-assistant-flightradar24) - Track aircraft flying over a configurable bounding box around your home using Flightradar24 (584★).
+- [Places](https://github.com/custom-components/places) - Reverse-geocodes a device tracker location through OpenStreetMap so automations can react to "at the supermarket" rather than raw coordinates (223★).
 
 ### 🧹 Vacuums
 
 _Control specific robot vacuums and surface their map data, beyond what comes built in._
 
 - [Xiaomi Cloud Map Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) - Presents a live view of a map for Xiaomi (Roborock/Viomi/Roidmi/Dreame) vacuums without a need for rooting (1,440★).
-- [Dreame Vacuum](https://github.com/Tasshack/dreame-vacuum) - Dreame robot vacuums with full map support, including no-go zones and selective room cleaning (2,321★).
+- [Dreame Vacuum](https://github.com/Tasshack/dreame-vacuum) - Dreame robot vacuums with full map support, including no-go zones and selective room cleaning (2,333★).
 
 ### 🔵 Bluetooth & BLE
 
 _Pull data from sensors that broadcast over Bluetooth, or use Bluetooth itself for room-level presence detection._
 
-- [BLE Monitor](https://github.com/custom-components/ble_monitor) - Passively read sensor data from Xiaomi MiBeacon, Govee, ATC, Inkbird, Qingping, and many other BLE sensors (2,256★).
-- [Bermuda](https://github.com/agittins/bermuda) - Room-level presence detection by triangulating BLE signals across multiple ESPHome receivers (2,163★).
+- [BLE Monitor](https://github.com/custom-components/ble_monitor) - Passively read sensor data from Xiaomi MiBeacon, Govee, ATC, Inkbird, Qingping, and many other BLE sensors (2,257★).
+- [Bermuda](https://github.com/agittins/bermuda) - Room-level presence detection by triangulating BLE signals across multiple ESPHome receivers (2,181★).
 - [BLE Battery Management Systems](https://github.com/patman15/BMS_BLE-HA) - Reads Bluetooth Low Energy battery management systems (BMS) from many vendors, exposing per-cell voltages, balancing, and SOC (380★).
-- [EcoFlow BLE](https://github.com/rabits/ha-ef-ble) - Pulls EcoFlow power stations and accessories over Bluetooth Low Energy, no cloud account required (443★).
-- [PadSpan HA](https://github.com/gbroeckling/padspanHA) - Shows which room every phone, watch and tag is in, live, on a 3D floor plan, using the ESPHome Bluetooth proxies you already have (306★).
+- [EcoFlow BLE](https://github.com/rabits/ha-ef-ble) - Pulls EcoFlow power stations and accessories over Bluetooth Low Energy, no cloud account required (448★).
+- [PadSpan HA](https://github.com/gbroeckling/padspanHA) - Shows which room every phone, watch and tag is in, live, on a 3D floor plan, using the ESPHome Bluetooth proxies you already have (309★).
 
 ### 🔋 Battery monitoring
 
 _Keep an eye on the batteries in all your devices and get warned before they run flat._
 
-- [Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) - Annotate every device with its battery type and quantity, then track replacements, low-battery warnings, and history (1,218★).
+- [Battery Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) - Annotate every device with its battery type and quantity, then track replacements, low-battery warnings, and history (1,231★).
 
 ### 🏷️ Vendor & brand
 
 _Pull a specific manufacturer's devices into Home Assistant, often with more features or better local control than what comes built in._
 
-- [SmartIR](https://github.com/smartHomeHub/SmartIR) - Integrates devices using Broadlink IR (2,872★).
-- [Sonoff LAN](https://github.com/AlexxIT/SonoffLAN) - Control Sonoff devices with eWeLink (original) firmware over LAN and/or Cloud (3,358★).
-- [Xiaomi MIoT](https://github.com/al-one/hass-xiaomi-miot) - Auto-integrate Xiaomi smart-home devices over Wi-Fi, BLE, and Zigbee using the MIoT-spec protocol (6,263★).
-- [Xiaomi Gateway 3](https://github.com/AlexxIT/XiaomiGateway3) - Local control of Xiaomi Multimode Gateway and Aqara Hub E1 over LAN, no cloud round-trips (2,812★).
-- [Midea AC LAN](https://github.com/wuwentao/midea_ac_lan) - Local control of Midea air conditioners, heat pumps, and other M-Smart devices (1,958★).
-- [SmartThinQ Sensors](https://github.com/ollo69/ha-smartthinq-sensors) - LG appliances (washers, dryers, AC, fridges) wired up via SmartThinQ with rich state and remote start (1,331★).
-- [Home Connect Alt](https://github.com/ekutner/home-connect-hass) - Alternative Home Connect integration for Bosch, Siemens, NEFF, and Gaggenau ovens, dishwashers, and washing machines, with richer state than the official one (1,038★).
-- [Tapo Devices](https://github.com/petretiandrea/home-assistant-tapo-p100) - TP-Link Tapo plugs, switches, bulbs, and energy monitoring (P100, P105, P110, L510, L530, L900) over LAN (988★).
-- [Meross](https://github.com/albertogeniola/meross-homeassistant) - Control Meross plugs, switches, bulbs, garage door openers, and humidifiers via the Meross IoT cloud (864★).
-- [HomeMatic IP Local](https://github.com/SukramJ/homematicip_local) - Local control of HomeMatic and HomeMatic IP devices through OpenCCU or RaspberryMatic, no cloud round-trips (613★).
+- [SmartIR](https://github.com/smartHomeHub/SmartIR) - Integrates devices using Broadlink IR (2,876★).
+- [Sonoff LAN](https://github.com/AlexxIT/SonoffLAN) - Control Sonoff devices with eWeLink (original) firmware over LAN and/or Cloud (3,360★).
+- [Xiaomi MIoT](https://github.com/al-one/hass-xiaomi-miot) - Auto-integrate Xiaomi smart-home devices over Wi-Fi, BLE, and Zigbee using the MIoT-spec protocol (6,276★).
+- [Xiaomi Gateway 3](https://github.com/AlexxIT/XiaomiGateway3) - Local control of Xiaomi Multimode Gateway and Aqara Hub E1 over LAN, no cloud round-trips (2,815★).
+- [Midea AC LAN](https://github.com/wuwentao/midea_ac_lan) - Local control of Midea air conditioners, heat pumps, and other M-Smart devices (1,961★).
+- [SmartThinQ Sensors](https://github.com/ollo69/ha-smartthinq-sensors) - LG appliances (washers, dryers, AC, fridges) wired up via SmartThinQ with rich state and remote start (1,333★).
+- [Home Connect Alt](https://github.com/ekutner/home-connect-hass) - Alternative Home Connect integration for Bosch, Siemens, NEFF, and Gaggenau ovens, dishwashers, and washing machines, with richer state than the official one (1,042★).
+- [Tapo Devices](https://github.com/petretiandrea/home-assistant-tapo-p100) - TP-Link Tapo plugs, switches, bulbs, and energy monitoring (P100, P105, P110, L510, L530, L900) over LAN (989★).
+- [Meross](https://github.com/albertogeniola/meross-homeassistant) - Control Meross plugs, switches, bulbs, garage door openers, and humidifiers via the Meross IoT cloud (863★).
+- [HomeMatic IP Local](https://github.com/SukramJ/homematicip_local) - Local control of HomeMatic and HomeMatic IP devices through OpenCCU or RaspberryMatic, no cloud round-trips (614★).
 - [Nest Protect](https://github.com/iMicknl/ha-nest-protect) - Track Nest Protect smoke and CO alarms with battery state, recent events, and per-room safety status (499★).
-- [Meross LAN](https://github.com/krahabb/meross_lan) - Local control of Meross plugs, switches, lights, and garage door openers, falling back to cloud only when needed (774★).
-- [LocalTuya](https://github.com/rospogrigio/localtuya) - Local control of Tuya devices over the LAN, no cloud round-trips, supporting plugs, lights, climate, and covers (4,032★).
+- [Meross LAN](https://github.com/krahabb/meross_lan) - Local control of Meross plugs, switches, lights, and garage door openers, falling back to cloud only when needed (779★).
+- [LocalTuya](https://github.com/rospogrigio/localtuya) - Local control of Tuya devices over the LAN, no cloud round-trips, supporting plugs, lights, climate, and covers (4,038★).
 - [SamsungTV Smart](https://github.com/ollo69/ha-samsungtv-smart) - Improved Samsung TV integration with SmartThings support, source switching, app launching, and per-app icons (688★).
-- [Dyson](https://github.com/libdyson-wg/ha-dyson) - Wi-Fi connected Dyson fans, purifiers, and humidifiers, with full per-mode control over the local network (454★).
-- [PetKit](https://github.com/RobertD502/home-assistant-petkit) - Adds PetKit feeders, fountains, and litter boxes over the manufacturer cloud, with full state and feeding controls (358★).
+- [Dyson](https://github.com/libdyson-wg/ha-dyson) - Wi-Fi connected Dyson fans, purifiers, and humidifiers, with full per-mode control over the local network (453★).
+- [PetKit](https://github.com/RobertD502/home-assistant-petkit) - Adds PetKit feeders, fountains, and litter boxes over the manufacturer cloud, with full state and feeding controls (360★).
 - [Miele](https://github.com/astrandb/miele) - Pairs Miele washing machines, dryers, dishwashers, ovens, and coffee machines, with detailed program state (260★).
-- [Home Connect Local](https://github.com/chris-mc1/homeconnect_local_hass) - Talks to Bosch, Siemens, NEFF, and Gaggenau appliances directly over the local network, no cloud detour (532★).
-- [hOn](https://github.com/gvigroux/hon) - Pulls Haier, Candy, and Hoover appliances from the official hOn cloud, exposing every state and parameter the app shows (297★).
-- [PETLIBRO](https://github.com/jjjonesjr33/petlibro) - Adds PETLIBRO smart pet feeders and fountains, with feeding schedules, dispense events, and battery levels (392★).
+- [Home Connect Local](https://github.com/chris-mc1/homeconnect_local_hass) - Talks to Bosch, Siemens, NEFF, and Gaggenau appliances directly over the local network, no cloud detour (547★).
+- [hOn](https://github.com/gvigroux/hon) - Pulls Haier, Candy, and Hoover appliances from the official hOn cloud, exposing every state and parameter the app shows (299★).
+- [PETLIBRO](https://github.com/jjjonesjr33/petlibro) - Adds PETLIBRO smart pet feeders and fountains, with feeding schedules, dispense events, and battery levels (398★).
 
 ### 🛠️ Automation tooling
 
 _Helpers that make automations easier to write, debug, and maintain._
 
-- [The Watchman](https://github.com/dummylabs/thewatchman) - Keep track of missing entities and services in your config files (704★).
-- [Browser Mod](https://github.com/thomasloven/hass-browser_mod) - Turn each browser into a controllable entity: pop up cards, navigate views, play sounds, or detect who is looking at the dashboard (1,851★).
+- [The Watchman](https://github.com/dummylabs/thewatchman) - Keep track of missing entities and services in your config files (705★).
+- [Browser Mod](https://github.com/thomasloven/hass-browser_mod) - Turn each browser into a controllable entity: pop up cards, navigate views, play sounds, or detect who is looking at the dashboard (1,857★).
 - [Pyscript](https://github.com/custom-components/pyscript) - Write automations and templates in Python instead of YAML (1,200★).
-- [Spook](https://github.com/frenck/spook) - A toolbox of helpful sensors, services, and templates that surface things the UI normally hides (1,850★).
-- [Scheduler Component](https://github.com/nielsfaber/scheduler-component) - Build weekly schedules for any entity through a card-driven UI, no YAML required (927★).
+- [Spook](https://github.com/frenck/spook) - A toolbox of helpful sensors, services, and templates that surface things the UI normally hides (2,005★).
+- [Scheduler Component](https://github.com/nielsfaber/scheduler-component) - Build weekly schedules for any entity through a card-driven UI, no YAML required (936★).
 - [Node-RED Companion](https://github.com/zachowj/hass-node-red) - Companion component for the node-red-contrib-home-assistant-websocket project that exposes services, sensors, and binary sensors back to your dashboards (591★).
-- [Magic Areas](https://github.com/jseidl/magic-areas) - Auto-build per-room presence, climate, and media area entities, with motion-triggered scenes and bright/dark detection (532★).
-- [Auto Backup](https://github.com/jcwillox/hass-auto-backup) - Automate backups with custom schedules, retention rules, encryption, and uploads to remote storage (467★).
+- [Magic Areas](https://github.com/jseidl/magic-areas) - Auto-build per-room presence, climate, and media area entities, with motion-triggered scenes and bright/dark detection (534★).
+- [Auto Backup](https://github.com/jcwillox/hass-auto-backup) - Automate backups with custom schedules, retention rules, encryption, and uploads to remote storage (468★).
 - [Multiscrape](https://github.com/danieldotnl/ha-multiscrape) - Scrape multiple values (HTML, XML, or JSON) from a page in one request and turn them into sensors (457★).
 - [Retry Service](https://github.com/amitfin/retry) - Wraps any service call so transient failures retry automatically with exponential backoff (177★).
 
@@ -388,26 +388,26 @@ _Helpers that make automations easier to write, debug, and maintain._
 
 _Local services that turn into sensors and calendars: garbage collection schedules, school holidays, traffic, weather alerts, and similar._
 
-- [Mail and Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) - Sensors for incoming and delivered packages plus USPS Informed Delivery preview images, all from your existing email account (902★).
-- [Irrigation Unlimited](https://github.com/rgc99/irrigation_unlimited) - Multi-zone irrigation controller with schedules, sequences, weather adjustments, and manual run support (471★).
+- [Mail and Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) - Sensors for incoming and delivered packages plus USPS Informed Delivery preview images, all from your existing email account (904★).
+- [Irrigation Unlimited](https://github.com/rgc99/irrigation_unlimited) - Multi-zone irrigation controller with schedules, sequences, weather adjustments, and manual run support (472★).
 - [Moonraker (Klipper)](https://github.com/marcolivierarsenault/moonraker-home-assistant) - Track Klipper-based 3D printers running Moonraker (Mainsail, Fluidd) with print progress, temperature, and webcam snapshots (512★).
-- [Smart Irrigation](https://github.com/jeroenterheerdt/HAsmartirrigation) - Calculates how long to run each irrigation zone based on evapotranspiration, recent rainfall, and weather forecasts (574★).
-- [UK Bin Collection](https://github.com/robbrad/UKBinCollectionData) - Council bin collection schedules across UK local authorities, exposed as next-pickup sensors per waste stream (368★).
+- [Smart Irrigation](https://github.com/jeroenterheerdt/HAsmartirrigation) - Calculates how long to run each irrigation zone based on evapotranspiration, recent rainfall, and weather forecasts (575★).
+- [UK Bin Collection](https://github.com/robbrad/UKBinCollectionData) - Council bin collection schedules across UK local authorities, exposed as next-pickup sensors per waste stream (372★).
 
 ### 🔐 Network & authentication
 
 _Sign in to Home Assistant with single sign-on, route through a tunnel, or pull network hardware into your dashboard._
 
-- [OIDC Auth](https://github.com/christiaangoossens/hass-oidc-auth) - Sign in with single sign-on through any OpenID Connect provider, including Authelia, Authentik, Keycloak, and Pocket ID (1,174★).
-- [OpenID Connect Auth](https://github.com/cavefire/hass-openid) - Sign in through any OpenID Connect provider, including Authelia, Keycloak, and Authentik (215★).
-- [TP-Link Router](https://github.com/AlexandrErohin/home-assistant-tplink-router) - Manages TP-Link and Mercusys routers with sensors, reboot button, switches, and per-client device tracking (414★).
+- [OIDC Auth](https://github.com/christiaangoossens/hass-oidc-auth) - Sign in with single sign-on through any OpenID Connect provider, including Authelia, Authentik, Keycloak, and Pocket ID (1,192★).
+- [OpenID Connect Auth](https://github.com/cavefire/hass-openid) - Sign in through any OpenID Connect provider, including Authelia, Keycloak, and Authentik (217★).
+- [TP-Link Router](https://github.com/AlexandrErohin/home-assistant-tplink-router) - Manages TP-Link and Mercusys routers with sensors, reboot button, switches, and per-client device tracking (415★).
 - [Mikrotik Router](https://github.com/tomaae/homeassistant-mikrotik_router) - Pulls Mikrotik routers and access points into your dashboard, with per-client traffic, DHCP leases, and PoE controls (479★).
 
 ### 🔗 Federation & multi-instance
 
 _Link multiple Home Assistant instances together, share entities across homes, or relay between them._
 
-- [Remote Home Assistant](https://github.com/custom-components/remote_homeassistant) - Link multiple instances together so entities, services, and events flow between them (1,291★).
+- [Remote Home Assistant](https://github.com/custom-components/remote_homeassistant) - Link multiple instances together so entities, services, and events flow between them (1,295★).
 
 ### 📊 Logging & analytics
 
@@ -426,28 +426,28 @@ _Lovelace plugins that drop into your dashboard. Grouped roughly by what they do
 
 _Full card collections that change the look and feel of your dashboards. Mushroom, Bubble Card, Floorplan, and similar all-in-one toolkits._
 
-- [Mushroom](https://github.com/piitaya/lovelace-mushroom) - A complete card collection with a soft, mobile-first aesthetic that you can drop into existing dashboards (5,290★).
-- [Bubble Card](https://github.com/Clooos/Bubble-Card) - Minimalist card collection with a pop-up touch and rich customization (4,752★).
-- [Floorplan](https://github.com/ExperienceLovelace/ha-floorplan) - Map entities onto an SVG of your house and animate them based on state changes (1,660★).
-- [UI Lovelace Minimalist](https://github.com/UI-Lovelace-Minimalist/UI) - Drop-in dashboard collection with a uniform minimalist look across all your views, including ready-made cards and a button card library (2,088★).
+- [Mushroom](https://github.com/piitaya/lovelace-mushroom) - A complete card collection with a soft, mobile-first aesthetic that you can drop into existing dashboards (5,306★).
+- [Bubble Card](https://github.com/Clooos/Bubble-Card) - Minimalist card collection with a pop-up touch and rich customization (4,771★).
+- [Floorplan](https://github.com/ExperienceLovelace/ha-floorplan) - Map entities onto an SVG of your house and animate them based on state changes (1,665★).
+- [UI Lovelace Minimalist](https://github.com/UI-Lovelace-Minimalist/UI) - Drop-in dashboard collection with a uniform minimalist look across all your views, including ready-made cards and a button card library (2,094★).
 
 ### 📐 Layout helpers
 
 _Cards that change where and how other cards appear: stack, fold, show conditionally, restyle, or template._
 
-- [Auto-Entities Card](https://github.com/thomasloven/lovelace-auto-entities) - Dynamically adds entities: 🔮 Magic (1,844★).
-- [Card Modder](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
+- [Auto-Entities Card](https://github.com/thomasloven/lovelace-auto-entities) - Dynamically adds entities: 🔮 Magic (1,847★).
+- [Card Modder](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,868★).
 - [Restriction Card](https://github.com/iantrich/restriction-card) - A card to provide restrictions on Lovelace cards defined within (327★).
-- [Config Template Card](https://github.com/iantrich/config-template-card) - Allow using templates in Lovelace (571★).
-- [Button card](https://github.com/custom-cards/button-card) - Highly customizable button for your entities (2,532★).
+- [Config Template Card](https://github.com/iantrich/config-template-card) - Allow using templates in Lovelace (574★).
+- [Button card](https://github.com/custom-cards/button-card) - Highly customizable button for your entities (2,534★).
 - [Expander Card](https://github.com/Alia5/lovelace-expander-card) - Expandable and collapsible card to group and hide other cards behind a header (423★).
-- [Layout Card](https://github.com/thomasloven/lovelace-layout-card) - Get fine-grained control over how cards are placed on your dashboard, including masonry-style and grid layouts (1,266★).
-- [Vertical Stack In Card](https://github.com/ofekashery/vertical-stack-in-card) - Group multiple cards into a single sleek card with one shared border (991★).
+- [Layout Card](https://github.com/thomasloven/lovelace-layout-card) - Get fine-grained control over how cards are placed on your dashboard, including masonry-style and grid layouts (1,268★).
+- [Vertical Stack In Card](https://github.com/ofekashery/vertical-stack-in-card) - Group multiple cards into a single sleek card with one shared border (992★).
 - [Fold Entity Row](https://github.com/thomasloven/lovelace-fold-entity-row) - A foldable row that hides extra entities behind a header until clicked (707★).
-- [State Switch](https://github.com/thomasloven/lovelace-state-switch) - Dynamically swap one card for another based on the state of an entity, the time of day, or the user viewing (481★).
-- [Swipe Navigation](https://github.com/zanna-37/hass-swipe-navigation) - Switch between dashboard views with a swipe gesture on mobile (588★).
-- [Custom Card Features](https://github.com/Nerwyn/custom-card-features) - Adds buttons, dropdowns, sliders, spinboxes, selectors, and toggles you can attach to tile cards to call any service (456★).
-- [Custom Sidebar](https://github.com/elchininet/custom-sidebar) - Personalise the sidebar per user or device, hide pages, reorder them, or restyle the look (307★).
+- [State Switch](https://github.com/thomasloven/lovelace-state-switch) - Dynamically swap one card for another based on the state of an entity, the time of day, or the user viewing (480★).
+- [Swipe Navigation](https://github.com/zanna-37/hass-swipe-navigation) - Switch between dashboard views with a swipe gesture on mobile (589★).
+- [Custom Card Features](https://github.com/Nerwyn/custom-card-features) - Adds buttons, dropdowns, sliders, spinboxes, selectors, and toggles you can attach to tile cards to call any service (457★).
+- [Custom Sidebar](https://github.com/elchininet/custom-sidebar) - Personalise the sidebar per user or device, hide pages, reorder them, or restyle the look (308★).
 - [Paper Buttons Row](https://github.com/jcwillox/lovelace-paper-buttons-row) - Highly configurable button rows that can call actions, fire haptics, and restyle per state (370★).
 - [Streamline Card](https://github.com/brunosabot/streamline-card) - Define a card template once and reuse it across the dashboard with different entities, no copy-paste YAML (279★).
 
@@ -455,46 +455,46 @@ _Cards that change where and how other cards appear: stack, fold, show condition
 
 _Visualise sensor data over time. Gauges, line graphs, bars, and Sankey diagrams._
 
-- [Mini Graph Card](https://github.com/kalkih/mini-graph-card) - A minimalistic sensor graph card (3,922★).
-- [ApexCharts Card](https://github.com/RomRider/apexcharts-card) - Advanced graphs and charts powered by ApexChartsJS with timelines, multi-axis, and event markers (1,913★).
+- [Mini Graph Card](https://github.com/kalkih/mini-graph-card) - A minimalistic sensor graph card (3,925★).
+- [ApexCharts Card](https://github.com/RomRider/apexcharts-card) - Advanced graphs and charts powered by ApexChartsJS with timelines, multi-axis, and event markers (1,916★).
 - [Sankey Chart](https://github.com/MindFreeze/ha-sankey-chart) - Sankey-style flow diagram for visualising power, water, or any other flow across your home (686★).
-- [Modern Circular Gauge](https://github.com/selvalt7/modern-circular-gauge) - Modern-looking circular gauge card with smooth animations, color stops, and template support (289★).
-- [Flex Table Card](https://github.com/custom-cards/flex-table-card) - Highly flexible table card with arbitrary columns, regex-matched entities, and per-row styling, useful for AppDaemon and templated content (286★).
-- [Sensor Bar Card Plus](https://github.com/cdelaet/sensor-bar-card-plus) - Highly configurable sensor bars and gauges with dynamic scales, multiple fill styles, targets, reference markers, and Tile card integration (104★).
+- [Modern Circular Gauge](https://github.com/selvalt7/modern-circular-gauge) - Modern-looking circular gauge card with smooth animations, color stops, and template support (290★).
+- [Flex Table Card](https://github.com/custom-cards/flex-table-card) - Highly flexible table card with arbitrary columns, regex-matched entities, and per-row styling, useful for AppDaemon and templated content (285★).
+- [Sensor Bar Card Plus](https://github.com/cdelaet/sensor-bar-card-plus) - Highly configurable sensor bars and gauges with dynamic scales, multiple fill styles, targets, reference markers, and Tile card integration (109★).
 
 ### 📋 Status & info rows
 
 _Compact rows that pack more information into entity-card style listings._
 
 - [Slider Entity Row](https://github.com/thomasloven/lovelace-slider-entity-row) - Add a slider to adjust, e.g., the brightness of lights in lovelace entity cards (930★).
-- [Battery State Card](https://github.com/maxwroc/battery-state-card) - List devices with their battery levels in a tidy card, sorted and color-coded (1,295★).
-- [Scheduler Card](https://github.com/nielsfaber/scheduler-card) - Build and edit weekly schedules for any entity right from the dashboard (1,285★).
-- [Entity Progress Card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) - Progress-bar card for any numeric entity, with thresholds, gradients, and templated icons (292★).
-- [Vehicle Status Card](https://github.com/ngocjohn/vehicle-status-card) - Dashboard card showing fuel or charge level, range, doors, lock state, and a customizable image of the car (312★).
+- [Battery State Card](https://github.com/maxwroc/battery-state-card) - List devices with their battery levels in a tidy card, sorted and color-coded (1,299★).
+- [Scheduler Card](https://github.com/nielsfaber/scheduler-card) - Build and edit weekly schedules for any entity right from the dashboard (1,294★).
+- [Entity Progress Card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) - Progress-bar card for any numeric entity, with thresholds, gradients, and templated icons (293★).
+- [Vehicle Status Card](https://github.com/ngocjohn/vehicle-status-card) - Dashboard card showing fuel or charge level, range, doors, lock state, and a customizable image of the car (314★).
 - [Timer Bar Card](https://github.com/rianadon/timer-bar-card) - Progress-bar card for any timer entity, with countdown, formatted remaining time, and configurable colors (610★).
 
 ### ☀️ Weather cards
 
 _Weather widgets with the look you actually want._
 
-- [Weather Chart Card](https://github.com/mlamberts78/weather-chart-card) - Weather card with a chart-style hourly forecast and customizable layout (461★).
+- [Weather Chart Card](https://github.com/mlamberts78/weather-chart-card) - Weather card with a chart-style hourly forecast and customizable layout (460★).
 - [Hourly Weather](https://github.com/decompil3d/lovelace-hourly-weather) - Show today's hourly forecast as a colored horizontal bar so you can see at a glance when conditions change (411★).
-- [Weather Radar](https://github.com/Makin-Things/weather-radar-card) - Animated rain radar card using the public RainViewer tile service, with country-level and regional zoom (480★).
-- [Clock Weather Card](https://github.com/pkissling/clock-weather-card) - Combined date, time, and weather forecast card with an iOS-inspired layout for the days ahead (920★).
-- [Horizon Card](https://github.com/rejuvenate/lovelace-horizon-card) - Visualises the position of the Sun over the horizon throughout the day, with sunrise, sunset, and twilight markers (693★).
+- [Weather Radar](https://github.com/Makin-Things/weather-radar-card) - Animated rain radar card using the public RainViewer tile service, with country-level and regional zoom (479★).
+- [Clock Weather Card](https://github.com/pkissling/clock-weather-card) - Combined date, time, and weather forecast card with an iOS-inspired layout for the days ahead (923★).
+- [Horizon Card](https://github.com/rejuvenate/lovelace-horizon-card) - Visualises the position of the Sun over the horizon throughout the day, with sunrise, sunset, and twilight markers (694★).
 
 ### 🎵 Media cards
 
 _Better ways to control media players, with album art, queues, and per-room presence._
 
-- [Mini Media Player](https://github.com/kalkih/mini-media-player) - A minimalistic media player card (1,733★).
+- [Mini Media Player](https://github.com/kalkih/mini-media-player) - A minimalistic media player card (1,736★).
 
 ### 🌡️ Climate cards
 
 _Replacement thermostat cards with a different look or feel._
 
-- [Thermostat Card](https://github.com/ciotlosm/lovelace-thermostat-dark-card) - Thermostat control card that looks like a Nest Thermostat (748★).
-- [Mini Climate](https://github.com/artem-sedykh/mini-climate-card) - Compact climate card with current temperature, target, and per-mode controls, sized for small dashboards and mobile (325★).
+- [Thermostat Card](https://github.com/ciotlosm/lovelace-thermostat-dark-card) - Thermostat control card that looks like a Nest Thermostat (749★).
+- [Mini Climate](https://github.com/artem-sedykh/mini-climate-card) - Compact climate card with current temperature, target, and per-mode controls, sized for small dashboards and mobile (326★).
 
 ### ⚡ Energy cards
 
@@ -506,46 +506,46 @@ _Visualise solar production, grid imports, battery state, and consumption flow._
 
 _Specialised controls for lights, color temperature, and effects._
 
-- [RGB Light Card](https://github.com/bokub/rgb-light-card) - Colorful buttons to control your RGB Lights (581★).
-- [Hue-Like Light Card](https://github.com/Gh61/lovelace-hue-like-light-card) - Light card styled and laid out like the Philips Hue app, with grouped scenes and per-bulb control (395★).
+- [RGB Light Card](https://github.com/bokub/rgb-light-card) - Colorful buttons to control your RGB Lights (582★).
+- [Hue-Like Light Card](https://github.com/Gh61/lovelace-hue-like-light-card) - Light card styled and laid out like the Philips Hue app, with grouped scenes and per-bulb control (394★).
 - [Light Entity Card](https://github.com/ljmerza/light-entity-card) - Compact card to control any light or switch entity with brightness, color temperature, and color picker (288★).
 
 ### 🗺️ Maps & location
 
 _Show a map of where your devices and people are, with history trails and custom overlays._
 
-- [ha-map-card](https://github.com/nathan-gs/ha-map-card) - Leaflet-based map card with history trails, custom tile layers, and tap actions (141★).
+- [ha-map-card](https://github.com/nathan-gs/ha-map-card) - Leaflet-based map card with history trails, custom tile layers, and tap actions (142★).
 
 ### 📸 Camera cards
 
 _Display camera streams the way you want them, with overlays, controls, event timelines, and pop-out viewers._
 
-- [Advanced Camera Card](https://github.com/dermotduffy/advanced-camera-card) - Comprehensive camera card with timelines, galleries, snapshots, clips, and per-event playback (1,225★).
+- [Advanced Camera Card](https://github.com/dermotduffy/advanced-camera-card) - Comprehensive camera card with timelines, galleries, snapshots, clips, and per-event playback (1,235★).
 
 ### 🧹 Vacuum cards
 
 _Show vacuum status, room maps, and start/stop controls in your dashboard._
 
-- [Vacuum Map Card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) - This card provides a user-friendly way to fully control Xiaomi (Roborock/Viomi/Dreame/Roidmi) and Neato (+ possibly other) vacuums (1,961★).
+- [Vacuum Map Card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) - This card provides a user-friendly way to fully control Xiaomi (Roborock/Viomi/Dreame/Roidmi) and Neato (+ possibly other) vacuums (1,962★).
 - [Vacuum Card](https://github.com/denysdovhan/vacuum-card) - A card for controlling a robot vacuum (1,275★).
-- [Valetudo Map](https://github.com/Hypfer/lovelace-valetudo-map-card) - Display the live map from a robot vacuum running Valetudo (cloudless firmware) directly on a dashboard (324★).
+- [Valetudo Map](https://github.com/Hypfer/lovelace-valetudo-map-card) - Display the live map from a robot vacuum running Valetudo (cloudless firmware) directly on a dashboard (326★).
 
 ### 📅 Calendar & feed
 
 _Calendar views and rolling feeds of upcoming events._
 
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive) - Calendar card with advanced settings (687★).
+- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive) - Calendar card with advanced settings (689★).
 - [Week Planner Card](https://github.com/FamousWolf/week-planner-card) - Responsive multi-day overview of upcoming events, alarms, and reminders (529★).
-- [Trash Card](https://github.com/idaho/hassio-trash-card) - Show the next trash pickup type (paper, plastic, organic) based on a calendar entity, with color-coded icons (389★).
-- [Calendar Card Pro](https://github.com/alexpfau/calendar-card-pro) - Customizable calendar card with event grouping, location indicators, and a clean modern look (1,328★).
+- [Trash Card](https://github.com/idaho/hassio-trash-card) - Show the next trash pickup type (paper, plastic, organic) based on a calendar entity, with color-coded icons (390★).
+- [Calendar Card Pro](https://github.com/alexpfau/calendar-card-pro) - Customizable calendar card with event grouping, location indicators, and a clean modern look (1,337★).
 
 ### 📡 Remote control
 
 _Virtual remotes for TVs, streamers, and AV gear._
 
-- [LG WebOS Remote Control](https://github.com/madmicio/LG-WebOS-Remote-Control) - Remote Control for LG TV WebOS (598★).
-- [HA Firemote](https://github.com/PRProd/HA-Firemote) - Virtual remote for Apple TV, Fire TV, Chromecast, Homatics, Shield, onn., Roku, Xiaomi, and more (1,116★).
-- [Universal Remote Card](https://github.com/Nerwyn/universal-remote-card) - Fully customizable virtual remote for any media device, supporting custom buttons and haptics (630★).
+- [LG WebOS Remote Control](https://github.com/madmicio/LG-WebOS-Remote-Control) - Remote Control for LG TV WebOS (599★).
+- [HA Firemote](https://github.com/PRProd/HA-Firemote) - Virtual remote for Apple TV, Fire TV, Chromecast, Homatics, Shield, onn., Roku, Xiaomi, and more (1,120★).
+- [Universal Remote Card](https://github.com/Nerwyn/universal-remote-card) - Fully customizable virtual remote for any media device, supporting custom buttons and haptics (639★).
 
 ### 🍃 Air quality
 
@@ -557,14 +557,14 @@ _Display readings from purifiers and air-quality sensors._
 
 _Hide the chrome, run full-screen, or turn an old tablet on the wall into a dedicated touch panel._
 
-- [Wall Panel](https://github.com/j-a-n/lovelace-wallpanel) - Wall-panel mode and photo-screensaver for tablets mounted on the wall (892★).
-- [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode) - Hide the header, sidebar, and overflow menu for a clean kiosk-style view (843★).
+- [Wall Panel](https://github.com/j-a-n/lovelace-wallpanel) - Wall-panel mode and photo-screensaver for tablets mounted on the wall (896★).
+- [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode) - Hide the header, sidebar, and overflow menu for a clean kiosk-style view (850★).
 
 ## Dashboards
 
 _Frameworks that replace or extend the default Home Assistant dashboard with a different look and feel._
 
-- [Dwains Dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) - A fully auto-generating dashboard for desktop, tablet and mobile (2,087★).
+- [Dwains Dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) - A fully auto-generating dashboard for desktop, tablet and mobile (2,088★).
 - [Mushroom Strategy](https://github.com/DigiLive/mushroom-strategy) - A strategy that automatically generates a dashboard using Mushroom cards (673★).
 
 ## Themes
@@ -581,22 +581,22 @@ _It is all about the looks, apply some style._
 - [Carbon Green](https://community.home-assistant.io/t/share-your-themes/22018/95?u=frenck) - Light carbon theme with green accents by Reua.
 - [Slate](https://github.com/seangreen2/slate_theme) - A dark theme close to the vanilla look (142★).
 - [Synthwave](https://github.com/bbbenji/synthwave-hass) - A theme influenced by the cover artwork of modern Synthwave bands (207★).
-- [Frosted Glass](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) - Modern frosted-glass dark and light themes with translucent cards (1,082★).
-- [iOS Themes](https://github.com/basnijholt/lovelace-ios-themes) - Themes inspired by iOS dark and light modes (889★).
-- [LCARS](https://github.com/th3jesta/ha-lcars) - Star Trek LCARS-inspired theme for the bridge feel (611★).
-- [Material You](https://github.com/Nerwyn/material-you-theme) - Material Design 3 theme that adapts to your accent color (486★).
-- [Graphite](https://github.com/TilmanGriesel/graphite) - Calm and clean theme with a focused, low-contrast feel (479★).
-- [Catppuccin](https://github.com/catppuccin/home-assistant) - Soothing pastel theme matching the popular Catppuccin palette across editors and apps (518★).
+- [Frosted Glass](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) - Modern frosted-glass dark and light themes with translucent cards (1,084★).
+- [iOS Themes](https://github.com/basnijholt/lovelace-ios-themes) - Themes inspired by iOS dark and light modes (890★).
+- [LCARS](https://github.com/th3jesta/ha-lcars) - Star Trek LCARS-inspired theme for the bridge feel (613★).
+- [Material You](https://github.com/Nerwyn/material-you-theme) - Material Design 3 theme that adapts to your accent color (489★).
+- [Graphite](https://github.com/TilmanGriesel/graphite) - Calm and clean theme with a focused, low-contrast feel (482★).
+- [Catppuccin](https://github.com/catppuccin/home-assistant) - Soothing pastel theme matching the popular Catppuccin palette across editors and apps (521★).
 - [Mushroom Themes](https://github.com/piitaya/lovelace-mushroom-themes) - Additional themes designed to pair with the Mushroom card collection (312★).
-- [visionOS](https://github.com/Nezz/homeassistant-visionos-theme) - Theme inspired by Apple's visionOS (448★).
-- [Nordic](https://github.com/coltondick/nordic-theme-main) - Light and dark themes in a Nordic palette, with several blue-tinted variants (46★).
+- [visionOS](https://github.com/Nezz/homeassistant-visionos-theme) - Theme inspired by Apple's visionOS (451★).
+- [Nordic](https://github.com/coltondick/nordic-theme-main) - Light and dark themes in a Nordic palette, with several blue-tinted variants (45★).
 
 ## Icon packs
 
 _Custom icon sets you install through HACS to replace or extend the default icons across your dashboards._
 
 - [Font Awesome Icons](https://github.com/thomasloven/hass-fontawesome) - Use the free icons from Font Awesome in your frontend (346★).
-- [Hass Hue Icons](https://github.com/arallsopp/hass-hue-icons) - Additional Philips Hue bulbs and fixtures icons (400★).
+- [Hass Hue Icons](https://github.com/arallsopp/hass-hue-icons) - Additional Philips Hue bulbs and fixtures icons (401★).
 
 ## Apps
 
@@ -620,26 +620,26 @@ _Created and maintained by the Home Assistant team._
 
 _Anyone can create an app, the following are created by the community._
 
-- [SSH & Web Terminal](https://github.com/hassio-addons/app-ssh) - SSH and Web-based terminal with tons of pre-loaded useful tools (549★).
-- [UniFi Controller](https://github.com/hassio-addons/app-unifi) - The UniFi Controller allows you to manage your UniFi network using a web browser (392★).
-- [Node-RED](https://github.com/hassio-addons/app-node-red) - Flow-based programming for the Internet of Things (662★).
-- [Plex Media Server](https://github.com/hassio-addons/app-plex) - Your recorded media beautifully organized and ready to stream (196★).
+- [SSH & Web Terminal](https://github.com/hassio-addons/app-ssh) - SSH and Web-based terminal with tons of pre-loaded useful tools (550★).
+- [UniFi Controller](https://github.com/hassio-addons/app-unifi) - The UniFi Controller allows you to manage your UniFi network using a web browser (394★).
+- [Node-RED](https://github.com/hassio-addons/app-node-red) - Flow-based programming for the Internet of Things (663★).
+- [Plex Media Server](https://github.com/hassio-addons/app-plex) - Your recorded media beautifully organized and ready to stream (195★).
 - [InfluxDB](https://github.com/hassio-addons/addon-influxdb) - Scalable datastore for metrics, events, and real-time analytics (204★).
-- [Grafana](https://github.com/hassio-addons/addon-grafana) - Open platform for beautiful analytics and monitoring (283★).
+- [Grafana](https://github.com/hassio-addons/addon-grafana) - Open platform for beautiful analytics and monitoring (284★).
 - [Tor](https://github.com/hassio-addons/app-tor) - Protect your privacy and access your instance via Tor (63★).
 - [Spotify Connect](https://github.com/hassio-addons/app-spotify-connect) - Stream music from Spotify directly to your Home Assistant device (265★).
-- [zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) - Zigbee to MQTT bridge, get rid of your proprietary Zigbee bridges (15,849★).
-- [AppDaemon](https://github.com/AppDaemon/appdaemon) - A loosely coupled, multi-threaded, sandboxed Python execution environment for writing automation apps (971★).
+- [zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) - Zigbee to MQTT bridge, get rid of your proprietary Zigbee bridges (15,886★).
+- [AppDaemon](https://github.com/AppDaemon/appdaemon) - A loosely coupled, multi-threaded, sandboxed Python execution environment for writing automation apps (970★).
 - [TasmoAdmin](https://github.com/hassio-addons/addon-tasmoadmin) - Centrally manage all your Sonoff-Tasmota devices (262★).
-- [Aircast](https://github.com/hassio-addons/app-aircast) - AirPlay capabilities for your Chromecast players (411★).
+- [Aircast](https://github.com/hassio-addons/app-aircast) - AirPlay capabilities for your Chromecast players (413★).
 - [AirSonos](https://github.com/hassio-addons/app-airsonos) - AirPlay capabilities for your Sonos players (123★).
 - [Tautulli](https://github.com/hassio-addons/addon-tautulli) - Monitor and get statistics from your Plex server (46★).
-- [motionEye](https://github.com/hassio-addons/addon-motioneye) - Simple, elegant and feature-rich CCTV/NVR for your cameras (340★).
+- [motionEye](https://github.com/hassio-addons/addon-motioneye) - Simple, elegant and feature-rich CCTV/NVR for your cameras (341★).
 - [JupyterLab](https://github.com/hassio-addons/addon-jupyterlab) - Create documents containing live code, equations, visualizations, and explanatory text (71★).
 - [Glances](https://github.com/hassio-addons/app-glances) - A cross-platform system monitoring tool written in Python (195★).
-- [AdGuard Home](https://github.com/hassio-addons/app-adguard-home) - A network-wide ad-and-tracker blocking DNS server with parental control (561★).
+- [AdGuard Home](https://github.com/hassio-addons/app-adguard-home) - A network-wide ad-and-tracker blocking DNS server with parental control (565★).
 - [Traccar](https://github.com/hassio-addons/addon-traccar) - Modern GPS tracking platform (160★).
-- [Hass.io Google Drive Backup](https://github.com/sabeechen/hassio-google-drive-backup) - A complete and easy-to-configure solution for backing up to Google Drive (3,586★).
+- [Hass.io Google Drive Backup](https://github.com/sabeechen/hassio-google-drive-backup) - A complete and easy-to-configure solution for backing up to Google Drive (3,584★).
 - [Grocy](https://github.com/hassio-addons/app-grocy) - ERP beyond your fridge! A groceries & household management solution for your home (465★).
 - [CrowdSec](https://github.com/crowdsecurity/home-assistant-addons) - A next-gen collaborative IPS/IDS to protect you from intrusion (100★).
 - [C-Gate Web Bridge](https://github.com/dougrathbone/cgateweb-homeassistant) - Bridge Clipsal C-Bus lighting and automation systems to Home Assistant via MQTT with auto-discovery (6★).
@@ -651,14 +651,14 @@ _Some of the best smart-home gadgets do not exist as products you can buy, but o
 ### 🧩 Standalone projects
 
 - [ESPHome](https://esphome.io/) - Program ESP8266 boards and ESP32 boards using YAML.
-- [Tasmota](https://github.com/arendst/Tasmota) - Firmware for ESP8266 boards and devices (25,033★).
-- [Sonoff NSPanel](https://github.com/joBr99/nspanel-lovelace-ui) - Custom firmware for Sonoff NSPanel touchscreens with a Lovelace-style UI (998★).
+- [Tasmota](https://github.com/arendst/Tasmota) - Firmware for ESP8266 boards and devices (25,056★).
+- [Sonoff NSPanel](https://github.com/joBr99/nspanel-lovelace-ui) - Custom firmware for Sonoff NSPanel touchscreens with a Lovelace-style UI (1,000★).
 - [CODESYS V3 Home Automation](https://github.com/MichielVanwelsenaere/HomeAutomation.CoDeSys3) - PLC home-automation software that communicates over MQTT for wired automation setups (150★).
 
 ### 🌉 DIY Gateways
 
-- [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) - A flexible MQTT gateway for IR, RF, BLE, MiFlora, SMS, and many sensors (4,129★).
-- [esp8266 Milight Hub](https://github.com/sidoh/esp8266_milight_hub) - Alternative hub for Milight/LimitlessLED devices that uses MQTT (1,050★).
+- [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) - A flexible MQTT gateway for IR, RF, BLE, MiFlora, SMS, and many sensors (4,135★).
+- [esp8266 Milight Hub](https://github.com/sidoh/esp8266_milight_hub) - Alternative hub for Milight/LimitlessLED devices that uses MQTT (1,052★).
 
 ### 🔨 DIY Projects
 
@@ -683,7 +683,7 @@ _Helpers, daemons, and developer tools that sit alongside Home Assistant rather 
 - [ADB Intents](https://gist.github.com/mcfrojd/9e6875e1db5c089b1e3ddeb7dba0f304) - List of ADB intents to control Android Devices.
 - [Home Assistant Config Helper for VSCode](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant) - Visual Studio Code Extension that provides auto-completion, config validation and snippets when editing your configuration.
 - [Home Assistant Taskbar Menu](https://github.com/PiotrMachowski/Home-Assistant-Taskbar-Menu) - A client for Windows that can display Lovelace views, control entities and show persistent notifications (345★).
-- [HA Desktop Widget](https://github.com/Robertg761/HA-Desktop-Widget) - Desktop app and widget for Windows, macOS and Linux to control entities, watch cameras, view sensors and pin tiles to the desktop (107★).
+- [HA Desktop Widget](https://github.com/Robertg761/HA-Desktop-Widget) - Desktop app and widget for Windows, macOS and Linux to control entities, watch cameras, view sensors and pin tiles to the desktop (112★).
 
 ## Online Resources
 
@@ -721,11 +721,11 @@ _Sit back, relax, watch, and learn._
 
 _Official channel first, then sorted by subscriber count. Refreshed nightly._
 
-- [Home Assistant](https://www.youtube.com/channel/UCbX3YkedQunLt7EQAdVxh7w) - Official channel for new launches and live streams (81.1K subs).
+- [Home Assistant](https://www.youtube.com/channel/UCbX3YkedQunLt7EQAdVxh7w) - Official channel for new launches and live streams (81.5K subs).
 - [The Hook Up](https://www.youtube.com/channel/UC2gyzKcHbYfqoXA5xbyGXtQ) - Smart-home tutorials, gadget reviews, and home-automation experiments by Robert Tait (586K subs).
 - [Everything Smart Home](https://www.youtube.com/c/EverythingSmartHome) - Smart-home and tech reviews, guides, and step-by-step DIY projects (247K subs).
 - [Home Automation Guy](https://www.youtube.com/@HomeAutomationGuy) - Smart-home tutorials, automations, and gear reviews by Alan Byrne (114K subs).
-- [Smart Home Junkie](https://www.youtube.com/@smarthomejunkie) - How-to videos and tutorials for starters and advanced users by Ed de Tollenaer (89.2K subs).
+- [Smart Home Junkie](https://www.youtube.com/@smarthomejunkie) - How-to videos and tutorials for starters and advanced users by Ed de Tollenaer (89.6K subs).
 - [digiblurDIY](https://www.youtube.com/channel/UC5ZdPKE2ckcBhljTc2R_qNA) - Hardware project tutorials and Tasmota automations (74.9K subs).
 - [Intermit.Tech](https://www.youtube.com/channel/UCv7UOhZ2XuPwm9SN5oJsCjA) - Tutorials and reviews covering cameras, home networking, ESP boards, and Node-RED (62.8K subs).
 - [BeardedTinker](https://www.youtube.com/channel/UCuqokNoK8ZFNQdXxvlE129g) - Smart-home tutorials and 3D printing (45.9K subs).
@@ -734,7 +734,7 @@ _Official channel first, then sorted by subscriber count. Refreshed nightly._
 - [KPeyanski](https://www.youtube.com/@kpeyanski) - Hands-on tutorials for hardware projects, dashboards, and integrations by Kiril Peyanski (34.1K subs).
 - [This Smart House](https://www.youtube.com/@thissmarthouse) - Beginner-friendly setup walkthroughs and product reviews by Ryan Holland (35.1K subs).
 - [SlackerLabs](https://www.youtube.com/@SlackerLabs) - Automation, scripting, and tinkering walkthroughs by Jeffrey Stone (30.4K subs).
-- [Michael Leen](https://www.youtube.com/@michaelsleen) - Smart-home tutorials and integration walkthroughs (28.4K subs).
+- [Michael Leen](https://www.youtube.com/@michaelsleen) - Smart-home tutorials and integration walkthroughs (28.5K subs).
 - [Technithusiast](https://www.youtube.com/@technithusiast) - Tutorials, integrations, and automations by Michael Montaque (23.1K subs).
 - [3ATIVE VFX](https://www.youtube.com/@3ATIVE) - Smart-home automations and integrations by VFX artist David Martin (20.7K subs).
 - [Smart Home Australia](https://www.youtube.com/@smart_home_australia) - Australia-flavored smart-home reviews and tutorials by Paul Toner (21.6K subs).
@@ -747,15 +747,15 @@ _Sorted alphabetically by language, then by subscriber count._
 
 - 🇸🇦 [Smart Tech Arabic](https://www.youtube.com/@SmartTechArabic) - Tutorials in Arabic by Shady Nafie (102K subs).
 - 🇧🇷 [Descomplicando Tech](https://www.youtube.com/@DescomplicandoTech) - Smart-home guides by Fabricio Goncalves (16.4K subs).
-- 🇫🇷 [AyLabs](https://www.youtube.com/@ay_labs) - Tutorials, integrations, and automation walkthroughs by Aymeric Le Feyer (14.9K subs).
-- 🇩🇪 [simon42](https://www.youtube.com/@simon42) - Tutorials, automations, and dashboard guides by Simon Müller (287K subs).
+- 🇫🇷 [AyLabs](https://www.youtube.com/@ay_labs) - Tutorials, integrations, and automation walkthroughs by Aymeric Le Feyer (15K subs).
+- 🇩🇪 [simon42](https://www.youtube.com/@simon42) - Tutorials, automations, and dashboard guides by Simon Müller (290K subs).
 - 🇩🇪 [haus:automation](https://www.youtube.com/@haus_automation) - Tutorials, integrations, and automation walkthroughs by Matthias Kleine (138K subs).
 - 🇩🇪 [SmartHome yourself](https://www.youtube.com/@Smarthomeyourself) - DIY smart-home builds and guides by Daniel Scheidler (35.8K subs).
 - 🇩🇪 [Tristans Smartes Heim](https://www.youtube.com/@tristanssmartesheim) - Smart-home setup guides and integrations by Tristan Küsters (14.5K subs).
 - 🇮🇹 [DinamoTech](https://www.youtube.com/@DinamoTech) - Smart-home tutorials and reviews by Francesco Cova (82.7K subs).
 - 🇮🇹 [Ipensieridellarchitetto](https://www.youtube.com/@ipensieridellarchitetto) - Domotics, technology, and AI walkthroughs (15.3K subs).
 - 🇪🇸 [Home Assistant y Domótica Fácil](https://www.youtube.com/@HomeAssistantFacil) - Smart-home tutorials and automations by Luis del Valle (148K subs).
-- 🇪🇸 [Tecnoyfoto](https://www.youtube.com/@Tecnoyfoto) - Tutorials and product reviews by Albert Barnosell (45.6K subs).
+- 🇪🇸 [Tecnoyfoto](https://www.youtube.com/@Tecnoyfoto) - Tutorials and product reviews by Albert Barnosell (45.7K subs).
 
 ### 🎙️ Podcasts
 
@@ -810,13 +810,13 @@ _Sorted alphabetically by language._
 _Home Assistant is not the only home-automation platform out there. If you want to compare, or if you have specific needs Home Assistant does not cover, the projects below are the most active alternatives. Some are commercial, some are open source, and a few solve very different problems._
 
 - [openHAB](https://github.com/openhab) - Java-based and aims at being a universal integration platform.
-- [Domoticz](https://github.com/domoticz/domoticz) - A lightweight Home Automation System (3,844★).
-- [Gladys](https://github.com/GladysAssistant/Gladys) - Open source program which runs on your Raspberry Pi (3,284★).
+- [Domoticz](https://github.com/domoticz/domoticz) - A lightweight Home Automation System (3,847★).
+- [Gladys](https://github.com/GladysAssistant/Gladys) - Open source program which runs on your Raspberry Pi (3,291★).
 - [SmartThings](https://www.smartthings.com/) - Commercial home automation hub by Samsung.
 - [Homey](https://homey.app/) - Commercial multi-protocol platform from Athom that puts local control first with Homey Pro, with Homey Cloud as a hosted option.
-- [Homebridge](https://github.com/homebridge/homebridge) - Lightweight Node.js server that bridges non-HomeKit devices into Apple Home, with a large plugin ecosystem (25,567★).
-- [Node-RED](https://github.com/node-red/node-red) - Flow-based visual programming tool for wiring together devices, APIs, and services, backed by the OpenJS Foundation (23,888★).
-- [ioBroker](https://github.com/ioBroker/ioBroker) - Integration platform for IoT with hundreds of adapters and strong European protocol support for KNX and HomeMatic (1,388★).
+- [Homebridge](https://github.com/homebridge/homebridge) - Lightweight Node.js server that bridges non-HomeKit devices into Apple Home, with a large plugin ecosystem (25,577★).
+- [Node-RED](https://github.com/node-red/node-red) - Flow-based visual programming tool for wiring together devices, APIs, and services, backed by the OpenJS Foundation (23,922★).
+- [ioBroker](https://github.com/ioBroker/ioBroker) - Integration platform for IoT with hundreds of adapters and strong European protocol support for KNX and HomeMatic (1,391★).
 - [FHEM](https://fhem.de/) - Perl-based server with 430+ modules and deep support for European protocols like KNX, EnOcean, and HomeMatic.
 - [Jeedom](https://github.com/jeedom/core) - French-origin, cloudless platform with a plugin marketplace, running on any Linux system (413★).
 - [Hubitat](https://hubitat.com/) - Commercial local-first hub supporting Z-Wave, Zigbee, and Matter with all automations running on the device.
@@ -826,9 +826,9 @@ _Home Assistant is not the only home-automation platform out there. If you want 
 
 _Like this list, but for adjacent topics? The lists below cover broader smart-home categories, specific protocols, and self-hosted software in general. They are good places to look when something does not fit Home Assistant directly but might solve part of your puzzle._
 
-- [awesome-iot](https://github.com/HQarroum/awesome-iot) - Curated list of awesome Internet of Things projects and resources (4,580★).
-- [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt#readme) - Curated list of MQTT related stuff (2,416★).
-- [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Curated list of awesome self hosted software (340,878★).
+- [awesome-iot](https://github.com/HQarroum/awesome-iot) - Curated list of awesome Internet of Things projects and resources (4,584★).
+- [awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt#readme) - Curated list of MQTT related stuff (2,419★).
+- [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Curated list of awesome self hosted software (342,976★).
 
 ## Contributing
 
