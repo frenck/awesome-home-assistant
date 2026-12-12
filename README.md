@@ -654,6 +654,7 @@ _Some of the best smart-home gadgets do not exist as products you can buy, but o
 - [Tasmota](https://github.com/arendst/Tasmota) - Firmware for ESP8266 boards and devices (25,033★).
 - [Sonoff NSPanel](https://github.com/joBr99/nspanel-lovelace-ui) - Custom firmware for Sonoff NSPanel touchscreens with a Lovelace-style UI (998★).
 - [CODESYS V3 Home Automation](https://github.com/MichielVanwelsenaere/HomeAutomation.CoDeSys3) - PLC home-automation software that communicates over MQTT for wired automation setups (150★).
+- [Levoit ESPHome](https://github.com/tuct/levoit) - Local ESPHome firmware for Levoit air purifiers and humidifiers, in place of the VeSync cloud.
 
 ### 🌉 DIY Gateways
 
