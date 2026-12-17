@@ -559,6 +559,7 @@ _Hide the chrome, run full-screen, or turn an old tablet on the wall into a dedi
 
 - [Wall Panel](https://github.com/j-a-n/lovelace-wallpanel) - Wall-panel mode and photo-screensaver for tablets mounted on the wall (892★).
 - [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode) - Hide the header, sidebar, and overflow menu for a clean kiosk-style view (843★).
+- [FreeKiosk](https://github.com/RushB-fr/freekiosk) - Open-source Android kiosk app that turns a wall tablet into a locked-down dashboard, with MQTT auto-discovery of 50 entities and a REST API (793★).
 
 ## Dashboards
 
