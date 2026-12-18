@@ -559,6 +559,7 @@ _Hide the chrome, run full-screen, or turn an old tablet on the wall into a dedi
 
 - [Wall Panel](https://github.com/j-a-n/lovelace-wallpanel) - Wall-panel mode and photo-screensaver for tablets mounted on the wall (892★).
 - [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode) - Hide the header, sidebar, and overflow menu for a clean kiosk-style view (843★).
+- [FreeKiosk](https://github.com/RushB-fr/freekiosk) - Open-source Android kiosk app that turns a wall tablet into a locked-down dashboard, with MQTT auto-discovery of 50 entities and a REST API (793★).
 
 ## Dashboards
 
@@ -655,6 +656,7 @@ _Some of the best smart-home gadgets do not exist as products you can buy, but o
 - [Sonoff NSPanel](https://github.com/joBr99/nspanel-lovelace-ui) - Custom firmware for Sonoff NSPanel touchscreens with a Lovelace-style UI (998★).
 - [CODESYS V3 Home Automation](https://github.com/MichielVanwelsenaere/HomeAutomation.CoDeSys3) - PLC home-automation software that communicates over MQTT for wired automation setups (150★).
 - [Firefly Luciferin](https://github.com/sblantipodi/firefly_luciferin) - DIY ambient lighting that mirrors the colors from a PC screen or HDMI source on an LED strip, with MQTT discovery and Matter over Wi-Fi on compatible controllers.
+- [Levoit ESPHome](https://github.com/tuct/levoit) - Local ESPHome firmware for Levoit air purifiers and humidifiers, in place of the VeSync cloud.
 
 ### 🌉 DIY Gateways
 
