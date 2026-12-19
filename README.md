@@ -393,6 +393,7 @@ _Local services that turn into sensors and calendars: garbage collection schedul
 - [Moonraker (Klipper)](https://github.com/marcolivierarsenault/moonraker-home-assistant) - Track Klipper-based 3D printers running Moonraker (Mainsail, Fluidd) with print progress, temperature, and webcam snapshots (512★).
 - [Smart Irrigation](https://github.com/jeroenterheerdt/HAsmartirrigation) - Calculates how long to run each irrigation zone based on evapotranspiration, recent rainfall, and weather forecasts (574★).
 - [UK Bin Collection](https://github.com/robbrad/UKBinCollectionData) - Council bin collection schedules across UK local authorities, exposed as next-pickup sensors per waste stream (368★).
+- [juju35 projects hub](https://juju35.github.io/homeassistant-projects/?kind=integration) - More than 30 integrations, many with their own sidebar panel, covering school portals, canteen menus, fuel prices and public transport to notifications, maintenance reminders and solar tracking.
 
 ### 🔐 Network & authentication
 
@@ -430,6 +431,7 @@ _Full card collections that change the look and feel of your dashboards. Mushroo
 - [Bubble Card](https://github.com/Clooos/Bubble-Card) - Minimalist card collection with a pop-up touch and rich customization (4,752★).
 - [Floorplan](https://github.com/ExperienceLovelace/ha-floorplan) - Map entities onto an SVG of your house and animate them based on state changes (1,660★).
 - [UI Lovelace Minimalist](https://github.com/UI-Lovelace-Minimalist/UI) - Drop-in dashboard collection with a uniform minimalist look across all your views, including ready-made cards and a button card library (2,088★).
+- [juju35 Home Assistant projects](https://juju35.github.io/homeassistant-projects/?kind=card) - Collection of more than 100 cards sharing one look (illustrated headers, light and dark themes) for vacuums, mowers, heating, energy, cameras, NAS, network gear and more, each with screenshots and every option documented.
 
 ### 📐 Layout helpers
 
@@ -686,7 +688,6 @@ _Helpers, daemons, and developer tools that sit alongside Home Assistant rather 
 - [Home Assistant Config Helper for VSCode](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant) - Visual Studio Code Extension that provides auto-completion, config validation and snippets when editing your configuration.
 - [Home Assistant Taskbar Menu](https://github.com/PiotrMachowski/Home-Assistant-Taskbar-Menu) - A client for Windows that can display Lovelace views, control entities and show persistent notifications (345★).
 - [HA Desktop Widget](https://github.com/Robertg761/HA-Desktop-Widget) - Desktop app and widget for Windows, macOS and Linux to control entities, watch cameras, view sensors and pin tiles to the desktop (107★).
-- [juju35 Home Assistant projects](https://juju35.github.io/homeassistant-projects/) - Catalog of more than 140 open source dashboard cards, custom integrations and themes, each with screenshots, configuration options and one-click install links.
 
 ## Online Resources
 
