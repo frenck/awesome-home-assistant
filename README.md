@@ -228,6 +228,7 @@ _Wire Home Assistant up to a large language model and let it read your devices, 
 
 - [LLM Vision](https://github.com/valentinfrlch/ha-llmvision) - Add visual intelligence to your automations: caption camera snapshots, summarize what is happening, react to specific events (1,533★).
 - [AI Automation Suggester](https://github.com/ITSpecialist111/ai_automation_suggester) - Scan your entities and ask an AI provider (OpenAI, Anthropic, Google, Groq, Ollama) for tailored automation suggestions, surfaced as notifications (811★).
+- [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Model Context Protocol server that lets AI assistants such as Claude and ChatGPT configure and automate Home Assistant.
 
 ### 💡 Lighting
 
@@ -501,6 +502,8 @@ _Replacement thermostat cards with a different look or feel._
 _Visualise solar production, grid imports, battery state, and consumption flow._
 
 - [Sunsynk Power Flow](https://github.com/slipx06/sunsynk-power-flow-card) - Visualise the live energy flow of Sunsynk and Deye inverters, mirroring the layout of the inverter screen (410★).
+
+- [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Model Context Protocol server that lets AI assistants such as Claude and ChatGPT configure and automate Home Assistant.
 
 ### 💡 Lighting cards
 
