@@ -269,7 +269,6 @@ _Pull your solar inverter, smart meter, home battery, or utility tariff into Hom
 - [Solar Optimizer](https://github.com/jmcollin78/solar_optimizer) - Starts and stops your appliances based on solar surplus production so you self-consume rather than export (250★).
 - [Dynamic Energy Cost](https://github.com/martinarva/dynamic_energy_cost) - Tracks real-time and cumulative energy cost against a dynamic price feed like Nord Pool or EPEX (207★).
 - [Energi Data Service](https://github.com/MTrab/energidataservice) - Fetches Danish electricity spot prices from the Energi Data Service API for use in price-aware automations (286★).
-- [Energy Hub](https://github.com/juju35/ha-energy-hub) - Sidebar panel for solar installations that reads the inverter, battery and forecast integrations you already have and shows production, self-consumption, battery cells, losses (clipping, shading, soiling) and payback.
 
 ### 📹 Cameras & video
 
@@ -298,7 +297,6 @@ _Send commands to voice speakers and media players, or relay what they hear and 
 - [YandexStation](https://github.com/AlexxIT/YandexStation) - Control Yandex Station speakers and other smart-home devices through Alice (2,025★).
 - [Yandex Smart Home](https://github.com/dext0r/yandex_smart_home) - Expose your devices to Yandex Alice and the Yandex smart-home app (1,102★).
 - [View Assist Companion](https://github.com/msp1974/ViewAssist_Companion_App) - Companion Android app and integration that turns a tablet into a hands-free voice and dashboard satellite (547★).
-- [Media Hub](https://github.com/juju35/ha-media-hub) - Media sidebar panel for the household: browse and request titles from Seerr, see what plays on Jellyfin, Plex or Emby and what Sonarr, Radarr and Lidarr bring next.
 
 ### 🚗 Cars & EV charging
 
@@ -385,8 +383,6 @@ _Helpers that make automations easier to write, debug, and maintain._
 - [Auto Backup](https://github.com/jcwillox/hass-auto-backup) - Automate backups with custom schedules, retention rules, encryption, and uploads to remote storage (467★).
 - [Multiscrape](https://github.com/danieldotnl/ha-multiscrape) - Scrape multiple values (HTML, XML, or JSON) from a page in one request and turn them into sensors (457★).
 - [Retry Service](https://github.com/amitfin/retry) - Wraps any service call so transient failures retry automatically with exponential backoff (177★).
-- [Notify Hub](https://github.com/juju35/ha-notify-hub) - One notification action with a priority, and the hub picks who gets it, on which phone and when: quiet hours, digests, deduplication and escalation until acknowledged.
-- [System Hub](https://github.com/juju35/ha-system-hub) - Admin sidebar panel for keeping your instance healthy: resources, updates, backups, logs, security, silent devices, batteries and Git versioning, each as a module you turn on or off.
 
 ### 🏘️ Civic & household
 
