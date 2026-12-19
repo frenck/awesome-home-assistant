@@ -503,8 +503,6 @@ _Visualise solar production, grid imports, battery state, and consumption flow._
 
 - [Sunsynk Power Flow](https://github.com/slipx06/sunsynk-power-flow-card) - Visualise the live energy flow of Sunsynk and Deye inverters, mirroring the layout of the inverter screen (410★).
 
-- [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Model Context Protocol server that lets AI assistants such as Claude and ChatGPT configure and automate Home Assistant.
-
 ### 💡 Lighting cards
 
 _Specialised controls for lights, color temperature, and effects._
