@@ -695,6 +695,7 @@ _Home Assistant has a thriving community of bloggers, YouTubers, podcasters, and
 
 #### English
 
+- [Durable Picks](https://www.durablepicks.com/) - Buy-it-for-life home gear ranked by failure modes, 20-year durability, and cost per decade.
 - [Smart Home Hobby](https://smarthomehobby.com/) - Features budget-friendly guides and information.
 - [Self Hosted Home](https://selfhostedhome.com/) - Articles on DIY home automation projects and self-hosted services.
 - [Tinkering with Home Automation](https://blog.ceard.tech/) - Tinkerer's blog and guides.
