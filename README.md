@@ -280,6 +280,7 @@ _Pair specific camera brands and video sources that Home Assistant does not supp
 - [Eufy Security](https://github.com/fuatakgun/eufy_security) - Manage Eufy Security cameras, doorbells, and base stations with live streams and event notifications (1,410★).
 - [Tapo Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) - Control TP-Link Tapo cameras with PTZ, motion events, and a live RTSP stream (2,073★).
 - [Dahua](https://github.com/rroller/dahua) - Pair Dahua cameras and doorbells with motion events, snapshots, sirens, and PTZ controls (580★).
+- [Dom.ru & Elektronny Gorod Intercom](https://github.com/gentslava/domru-elektronny-gorod) - Connect Dom.ru (ER-Telecom) and Elektronny Gorod (Novotelecom) smart intercoms with real-time FCM doorbell calls, two-way SIP audio, cameras, locks, and Media Browser archive (48★).
 
 ### 🚨 Security & alarm
 
