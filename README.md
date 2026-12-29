@@ -228,6 +228,7 @@ _Wire Home Assistant up to a large language model and let it read your devices, 
 
 - [LLM Vision](https://github.com/valentinfrlch/ha-llmvision) - Add visual intelligence to your automations: caption camera snapshots, summarize what is happening, react to specific events (1,533★).
 - [AI Automation Suggester](https://github.com/ITSpecialist111/ai_automation_suggester) - Scan your entities and ask an AI provider (OpenAI, Anthropic, Google, Groq, Ollama) for tailored automation suggestions, surfaced as notifications (811★).
+- [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) - Model Context Protocol server that lets AI assistants such as Claude and ChatGPT configure and automate Home Assistant.
 
 ### 💡 Lighting
 
