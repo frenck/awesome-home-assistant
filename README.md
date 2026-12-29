@@ -437,7 +437,7 @@ _Full card collections that change the look and feel of your dashboards. Mushroo
 _Cards that change where and how other cards appear: stack, fold, show conditionally, restyle, or template._
 
 - [Auto-Entities Card](https://github.com/thomasloven/lovelace-auto-entities) - Dynamically adds entities: 🔮 Magic (1,844★).
-- [Card Modder](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
+- [Card Mod](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
 - [Restriction Card](https://github.com/iantrich/restriction-card) - A card to provide restrictions on Lovelace cards defined within (327★).
 - [Config Template Card](https://github.com/iantrich/config-template-card) - Allow using templates in Lovelace (571★).
 - [Button card](https://github.com/custom-cards/button-card) - Highly customizable button for your entities (2,532★).
