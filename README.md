@@ -430,6 +430,7 @@ _Full card collections that change the look and feel of your dashboards. Mushroo
 - [Bubble Card](https://github.com/Clooos/Bubble-Card) - Minimalist card collection with a pop-up touch and rich customization (4,752★).
 - [Floorplan](https://github.com/ExperienceLovelace/ha-floorplan) - Map entities onto an SVG of your house and animate them based on state changes (1,660★).
 - [UI Lovelace Minimalist](https://github.com/UI-Lovelace-Minimalist/UI) - Drop-in dashboard collection with a uniform minimalist look across all your views, including ready-made cards and a button card library (2,088★).
+- [juju35 Home Assistant projects](https://juju35.github.io/homeassistant-projects/?kind=card) - Collection of more than 100 cards sharing one look (illustrated headers, light and dark themes) for vacuums, mowers, heating, energy, cameras, NAS, network gear and more, each with screenshots and every option documented.
 
 ### 📐 Layout helpers
 
