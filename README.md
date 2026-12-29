@@ -383,6 +383,7 @@ _Helpers that make automations easier to write, debug, and maintain._
 - [Auto Backup](https://github.com/jcwillox/hass-auto-backup) - Automate backups with custom schedules, retention rules, encryption, and uploads to remote storage (467★).
 - [Multiscrape](https://github.com/danieldotnl/ha-multiscrape) - Scrape multiple values (HTML, XML, or JSON) from a page in one request and turn them into sensors (457★).
 - [Retry Service](https://github.com/amitfin/retry) - Wraps any service call so transient failures retry automatically with exponential backoff (177★).
+- [PushWard](https://github.com/mac-lucky/pushward-hass) - Mirror entities and automations to iPhone Live Activities, Android Live Updates and push-updated widgets (21★).
 
 ### 🏘️ Civic & household
 
